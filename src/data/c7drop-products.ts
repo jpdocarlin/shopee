@@ -2,7 +2,7 @@
 // (c7drop.com.br) via API pública. Preço é o custo do fornecedor — quem
 // revende define sua própria margem em cima disso. Sem descrição: o texto
 // do anúncio é gerado por IA na hora, não fica salvo aqui.
-// Snapshot de 2026-12-05 — 1391 produtos, na ordem retornada pela API
+// Snapshot de 2026-12-06 — 1391 produtos, na ordem retornada pela API
 // (sort=relevance). As categorias "Fora de Estoque" e "Anúncios em Massa"
 // ficam no arquivo de propósito: quem filtra é o c7drop-product-picker.
 export type C7DropProduct = {
@@ -94,7 +94,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1795032443227-18efdca9.webp",
     category: "Iluminação",
-    stock: 49,
+    stock: 48,
     manageStock: true,
   },
   {
@@ -1095,7 +1095,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1796429934250-6de52ade.webp",
     category: "Brinquedos",
-    stock: 38,
+    stock: 37,
     manageStock: true,
   },
   {
@@ -3536,9 +3536,9 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     priceCents: 18600,
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/61366e5208-1-27.jpg",
-    category: "Produtos diversos",
+    category: "Fora de Estoque",
     stock: -31,
-    manageStock: false,
+    manageStock: true,
   },
   {
     id: "cmrnvsd5k07wtiudhonu3hkan",
@@ -4626,7 +4626,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/6b9927239b-1-66.jpg",
     category: "Casa e Utensílios Domésticos",
-    stock: -34,
+    stock: -35,
     manageStock: false,
   },
   {
@@ -9147,7 +9147,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/f4abcae5d2-5-29.jpg",
     category: "Casa e Utensílios Domésticos",
-    stock: -87,
+    stock: -88,
     manageStock: false,
   },
   {
@@ -11633,7 +11633,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/84525cbab8-Prancheta-1-9.png",
     category: "Fones de Ouvido",
-    stock: -31,
+    stock: -32,
     manageStock: false,
   },
   {
@@ -15065,7 +15065,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/58261b9a84-1-5.png",
     category: "Câmeras",
-    stock: -7,
+    stock: -8,
     manageStock: false,
   },
   {
