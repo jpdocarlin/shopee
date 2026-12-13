@@ -2,7 +2,7 @@
 // (c7drop.com.br) via API pública. Preço é o custo do fornecedor — quem
 // revende define sua própria margem em cima disso. Sem descrição: o texto
 // do anúncio é gerado por IA na hora, não fica salvo aqui.
-// Snapshot de 2026-12-12 — 1397 produtos, na ordem retornada pela API
+// Snapshot de 2026-12-13 — 1398 produtos, na ordem retornada pela API
 // (sort=relevance). As categorias "Fora de Estoque" e "Anúncios em Massa"
 // ficam no arquivo de propósito: quem filtra é o c7drop-product-picker.
 export type C7DropProduct = {
@@ -20,6 +20,17 @@ export type C7DropProduct = {
 };
 
 export const C7DROP_PRODUCTS: C7DropProduct[] = [
+  {
+    id: "cmxkxxth40ipxlrte6yen8mjm",
+    name: "Mouse Gamer Com Fio Cor Preto",
+    slug: "mouse-gamer-com-fio-cor-preto",
+    priceCents: 1750,
+    compareAtPriceCents: null,
+    image: "https://arquivos.c7drop.com.br/uploads/1797112548381-30547b2f.webp",
+    category: "Informática",
+    stock: 50,
+    manageStock: true,
+  },
   {
     id: "cmxjoanri0752lrtet8rjt5jz",
     name: "Fone De Ouvido Sem Fio Ft-1825 Clip-on Condução De Ar",
@@ -1227,7 +1238,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1788529877398-126183c7.webp",
     category: "Produtos diversos",
-    stock: 25,
+    stock: 24,
     manageStock: true,
   },
   {
@@ -2371,7 +2382,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1784993887205-231dca28.webp",
     category: "Informática",
-    stock: 37,
+    stock: 36,
     manageStock: true,
   },
   {
@@ -3768,7 +3779,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/0507ee5c6e-3-11.jpg",
     category: "Produtos diversos",
-    stock: -21,
+    stock: -22,
     manageStock: false,
   },
   {
@@ -5682,7 +5693,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/28ac579502-1-1.webp",
     category: "Informática",
-    stock: -96,
+    stock: -98,
     manageStock: false,
   },
   {
@@ -6617,7 +6628,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/6d0ecc5d22-4-21.jpg",
     category: "Produtos diversos",
-    stock: -13,
+    stock: -14,
     manageStock: false,
   },
   {
@@ -8916,7 +8927,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/b4540c5bfe-9-1.jpg",
     category: "Brinquedos",
-    stock: -17,
+    stock: -18,
     manageStock: false,
   },
   {
@@ -11985,7 +11996,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/62c500189e-Prancheta-1-13.png",
     category: "Relogios e Smartwatchs",
-    stock: 0,
+    stock: -1,
     manageStock: false,
   },
   {
@@ -12238,7 +12249,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/081fae2cfa-Prancheta-1-17.png",
     category: "Casa e Utensílios Domésticos",
-    stock: -6,
+    stock: -8,
     manageStock: false,
   },
   {
@@ -13965,7 +13976,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/3b990d6669-6-5.webp",
     category: "Fora de Estoque",
-    stock: 8,
+    stock: 7,
     manageStock: true,
   },
   {
@@ -14757,7 +14768,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/dd5bf89801-11-44.webp",
     category: "Ring Light & Suportes",
-    stock: -8,
+    stock: -9,
     manageStock: false,
   },
   {
@@ -14966,7 +14977,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/0223a406c9-8-45.webp",
     category: "Produtos diversos",
-    stock: 36,
+    stock: 35,
     manageStock: true,
   },
   {
