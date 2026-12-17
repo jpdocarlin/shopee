@@ -2,7 +2,7 @@
 // (c7drop.com.br) via API pública. Preço é o custo do fornecedor — quem
 // revende define sua própria margem em cima disso. Sem descrição: o texto
 // do anúncio é gerado por IA na hora, não fica salvo aqui.
-// Snapshot de 2026-12-16 — 1398 produtos, na ordem retornada pela API
+// Snapshot de 2026-12-17 — 1402 produtos, na ordem retornada pela API
 // (sort=relevance). As categorias "Fora de Estoque" e "Anúncios em Massa"
 // ficam no arquivo de propósito: quem filtra é o c7drop-product-picker.
 export type C7DropProduct = {
@@ -20,6 +20,50 @@ export type C7DropProduct = {
 };
 
 export const C7DROP_PRODUCTS: C7DropProduct[] = [
+  {
+    id: "cmxqn52552mjilrtex73kc5o6",
+    name: "Pacote De 10 Pilas AA lcalinas Baterias Rainbow",
+    slug: "pacote-de-10-pilas-aa-lcalinas-baterias-rainbow",
+    priceCents: 3600,
+    compareAtPriceCents: null,
+    image: "https://arquivos.c7drop.com.br/uploads/1797455957293-73d7e103.webp",
+    category: "Produtos diversos",
+    stock: 50,
+    manageStock: true,
+  },
+  {
+    id: "cmxqmjrvc2m8tlrtev3du0wdc",
+    name: "Adaptador Placa de Rede PCI Express TX201 com Porta de 2.5 Gigabits",
+    slug: "adaptador-placa-de-rede-pci-express-tx201-com-porta-de-2-5-gigabits",
+    priceCents: 14600,
+    compareAtPriceCents: null,
+    image: "https://arquivos.c7drop.com.br/uploads/1797454243374-66d3fb31.webp",
+    category: "Informática",
+    stock: 50,
+    manageStock: true,
+  },
+  {
+    id: "cmxqlfgz92lqilrte45f15ngb",
+    name: "Estojo Porta Óculos Dobrável 5 Divisórias Viagem Portátil Preto Cinza",
+    slug: "estojo-porta-oculos-dobravel-5-divisorias-viagem-portatil-preto-cinza",
+    priceCents: 4300,
+    compareAtPriceCents: null,
+    image: "https://arquivos.c7drop.com.br/uploads/1797453643040-8c89d639.webp",
+    category: "Produtos diversos",
+    stock: 50,
+    manageStock: true,
+  },
+  {
+    id: "cmxqk84nc2l8olrtec85vu30w",
+    name: "Adaptador Otg Usb A Macho Para Usb C Fêmea Peining",
+    slug: "adaptador-otg-usb-a-macho-para-usb-c-femea-peining",
+    priceCents: 1000,
+    compareAtPriceCents: null,
+    image: "https://arquivos.c7drop.com.br/uploads/1797451103783-a932e6a8.webp",
+    category: "Informática",
+    stock: 50,
+    manageStock: true,
+  },
   {
     id: "cmxkxxth40ipxlrte6yen8mjm",
     name: "Mouse Gamer Com Fio Cor Preto",
@@ -2074,7 +2118,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1786203048501-af120076.webp",
     category: "Salão & Barbearia",
-    stock: 44,
+    stock: 43,
     manageStock: true,
   },
   {
@@ -2371,7 +2415,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1785191770547-055a0858.webp",
     category: "Informática",
-    stock: 42,
+    stock: 41,
     manageStock: true,
   },
   {
@@ -4021,7 +4065,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/c129df8a2e-6-11.jpg",
     category: "Produtos diversos",
-    stock: 97,
+    stock: 96,
     manageStock: true,
   },
   {
@@ -4450,7 +4494,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/dd0fbc8de0-1-4.jpg",
     category: "Produtos diversos",
-    stock: 0,
+    stock: -2,
     manageStock: false,
   },
   {
@@ -4890,7 +4934,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/ea76a2adce-image_944b8583.png",
     category: "Casa e Utensílios Domésticos",
-    stock: -11,
+    stock: -12,
     manageStock: false,
   },
   {
@@ -5979,7 +6023,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/e96a8d71f5-2-19.jpg",
     category: "Celulares e Smartphones",
-    stock: -47,
+    stock: -48,
     manageStock: false,
   },
   {
@@ -6463,7 +6507,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/82b9ce285e-2-37.jpg",
     category: "Celulares e Smartphones",
-    stock: 45,
+    stock: 44,
     manageStock: true,
   },
   {
@@ -8542,7 +8586,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/52fe7fda22-4-23.jpg",
     category: "Mais vendidos",
-    stock: -7,
+    stock: -8,
     manageStock: false,
   },
   {
@@ -9576,7 +9620,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/1c0eb0bb48-4-6.jpg",
     category: "Informática",
-    stock: 0,
+    stock: -2,
     manageStock: true,
   },
   {
@@ -9818,7 +9862,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/40ed36bea7-7-23.webp",
     category: "Brinquedos",
-    stock: 48,
+    stock: 47,
     manageStock: true,
   },
   {
@@ -10896,7 +10940,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/50121b2ec0-Prancheta-2-8.png",
     category: "Informática",
-    stock: -4,
+    stock: -6,
     manageStock: false,
   },
   {
@@ -12634,7 +12678,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/b2622e457e-1-1.png",
     category: "Media Streaming",
-    stock: -13,
+    stock: -15,
     manageStock: false,
   },
   {
@@ -13162,7 +13206,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/cea0575c46-Capa-15.png",
     category: "Câmeras",
-    stock: -2,
+    stock: -3,
     manageStock: false,
   },
   {
@@ -13316,7 +13360,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/d34dc0dc28-1-11.png",
     category: "Informática",
-    stock: -5,
+    stock: -6,
     manageStock: false,
   },
   {
@@ -14119,7 +14163,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/95d3f51ec9-4-1.webp",
     category: "Salão & Barbearia",
-    stock: -3,
+    stock: -5,
     manageStock: false,
   },
   {
@@ -14251,7 +14295,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/e06dc814ab-1-22.webp",
     category: "Brinquedos",
-    stock: 45,
+    stock: 43,
     manageStock: true,
   },
   {
@@ -14482,7 +14526,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/69a26f5aa1-16.webp",
     category: "Games",
-    stock: 79,
+    stock: 0,
     manageStock: true,
   },
   {
@@ -14845,7 +14889,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/c7f8a4952e-18-1.jpg",
     category: "Relogios e Smartwatchs",
-    stock: -4,
+    stock: -5,
     manageStock: false,
   },
   {
@@ -15021,7 +15065,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/98561cd0dc-10-36.webp",
     category: "Brinquedos",
-    stock: 8,
+    stock: 7,
     manageStock: true,
   },
   {
@@ -15307,7 +15351,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/eee0d0c863-8118csCTRuL._AC_SL1500_-1.jpg",
     category: "Informática",
-    stock: -551,
+    stock: -555,
     manageStock: false,
   },
   {
