@@ -2,7 +2,7 @@
 // (c7drop.com.br) via API pública. Preço é o custo do fornecedor — quem
 // revende define sua própria margem em cima disso. Sem descrição: o texto
 // do anúncio é gerado por IA na hora, não fica salvo aqui.
-// Snapshot de 2026-12-18 — 1402 produtos, na ordem retornada pela API
+// Snapshot de 2026-12-18 — 1404 produtos, na ordem retornada pela API
 // (sort=relevance). As categorias "Fora de Estoque" e "Anúncios em Massa"
 // ficam no arquivo de propósito: quem filtra é o c7drop-product-picker.
 export type C7DropProduct = {
@@ -20,6 +20,28 @@ export type C7DropProduct = {
 };
 
 export const C7DROP_PRODUCTS: C7DropProduct[] = [
+  {
+    id: "cmxtlib1p40gzlrtehl3rf8ky",
+    name: "Embaralhador De Cartas Automático Baralhos Truco Uno A Pilha",
+    slug: "embaralhador-de-cartas-automatico-baralhos-truco-uno-a-pilha",
+    priceCents: 6100,
+    compareAtPriceCents: null,
+    image: "https://arquivos.c7drop.com.br/uploads/1797634526286-02917c68.webp",
+    category: "Produtos diversos",
+    stock: 50,
+    manageStock: true,
+  },
+  {
+    id: "cmxtkbl2i400mlrtez5o7d1y3",
+    name: "Relógio Despertador Digital Fala Hora E Temp. Cabeceira Mesa ROSA",
+    slug: "relogio-despertador-digital-fala-hora-e-temp-cabeceira-mesa-rosa",
+    priceCents: 3700,
+    compareAtPriceCents: null,
+    image: "https://arquivos.c7drop.com.br/uploads/1797633021027-9fbc8b81.webp",
+    category: "Casa e Utensílios Domésticos",
+    stock: 30,
+    manageStock: true,
+  },
   {
     id: "cmxqn52552mjilrtex73kc5o6",
     name: "Pacote De 10 Pilas AA lcalinas Baterias Rainbow",
@@ -215,7 +237,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1795032443227-18efdca9.webp",
     category: "Iluminação",
-    stock: 40,
+    stock: 39,
     manageStock: true,
   },
   {
@@ -3141,7 +3163,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/aa37379955-5-33.jpg",
     category: "Ferramentas",
-    stock: -4,
+    stock: -5,
     manageStock: false,
   },
   {
@@ -4659,7 +4681,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/cb6da071f7-6-56.jpg",
     category: "Ferramentas",
-    stock: 0,
+    stock: -1,
     manageStock: false,
   },
   {
@@ -6089,7 +6111,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/7367dac8cf-1-13.jpg",
     category: "Fora de Estoque",
-    stock: 90,
+    stock: 89,
     manageStock: true,
   },
   {
@@ -7464,7 +7486,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/ab84477f5c-1-12.jpg",
     category: "Ferramentas",
-    stock: -6,
+    stock: -7,
     manageStock: false,
   },
   {
@@ -10907,7 +10929,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/038cc32bbf-Prancheta-2-13.png",
     category: "Fones de Ouvido",
-    stock: -15,
+    stock: -16,
     manageStock: false,
   },
   {
@@ -13888,7 +13910,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/9a5d081df4-2-2.webp",
     category: "Brinquedos",
-    stock: -569,
+    stock: -570,
     manageStock: false,
   },
   {
