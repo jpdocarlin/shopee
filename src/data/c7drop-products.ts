@@ -2389,7 +2389,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     id: "cms40ijdp000a7as8ktup8adp",
     name: "Adaptador USB sem fio Archer T3UPlus Dual Ac1300",
     slug: "adaptador-usb-sem-fio-archer-t3uplus-dual-ac1300",
-    priceCents: 12101,
+    priceCents: 13900,
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1785203850223-a7af12ab.webp",
     category: "Informática",
@@ -5975,7 +5975,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     id: "cmrnvrca706b8iudh2y5u1s1k",
     name: "Adaptador Usb Wi-fi T2u Nano Tp-link Ac600 Archer Dual Band",
     slug: "adaptador-usb-wi-fi-t2u-nano-tp-link-ac600-archer-dual-band",
-    priceCents: 10000,
+    priceCents: 13000,
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/ec8301090f-1-24.jpg",
     category: "Informática",
@@ -7750,7 +7750,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/d15411eac0-1-40.jpg",
     category: "Produtos diversos",
-    stock: -33,
+    stock: -34,
     manageStock: false,
   },
   {
@@ -12271,7 +12271,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/37c1b267cd-3-2.webp",
     category: "Iluminação",
-    stock: 64,
+    stock: 63,
     manageStock: true,
   },
   {
@@ -14174,7 +14174,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/3e08717deb-3-2.webp",
     category: "Salão & Barbearia",
-    stock: -20,
+    stock: -21,
     manageStock: false,
   },
   {
@@ -15087,7 +15087,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/98561cd0dc-10-36.webp",
     category: "Brinquedos",
-    stock: 6,
+    stock: 0,
     manageStock: true,
   },
   {
@@ -15186,7 +15186,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/197008a9bb-3-FoneOuvidoGatinhaBluetoothLedOrelhaGatoCria.jpeg",
     category: "Fones de Ouvido",
-    stock: -30,
+    stock: -31,
     manageStock: false,
   },
   {
