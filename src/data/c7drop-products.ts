@@ -116,7 +116,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1797032891664-7d15da2c.webp",
     category: "Carregadores & Power Banks",
-    stock: 50,
+    stock: 48,
     manageStock: true,
   },
   {
@@ -325,7 +325,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1794688188603-bf5dfcbb.webp",
     category: "Carregadores & Power Banks",
-    stock: 40,
+    stock: 0,
     manageStock: true,
   },
   {
@@ -1117,7 +1117,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1790897741615-9668cc80.webp",
     category: "Fora de Estoque",
-    stock: 2,
+    stock: 1,
     manageStock: true,
   },
   {
@@ -4735,9 +4735,9 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     priceCents: 57000,
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/fa9cb3b97c-8-43.jpg",
-    category: "Casa e Utensílios Domésticos",
+    category: "Fora de Estoque",
     stock: -12,
-    manageStock: false,
+    manageStock: true,
   },
   {
     id: "cmrnvrweh0768iudh4rj2mk9x",
@@ -6529,7 +6529,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/82b9ce285e-2-37.jpg",
     category: "Celulares e Smartphones",
-    stock: 41,
+    stock: 40,
     manageStock: true,
   },
   {
@@ -10214,7 +10214,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/84b1e4de85-1-13.webp",
     category: "Brinquedos",
-    stock: -2,
+    stock: -3,
     manageStock: false,
   },
   {
@@ -12315,7 +12315,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/081fae2cfa-Prancheta-1-17.png",
     category: "Casa e Utensílios Domésticos",
-    stock: -18,
+    stock: -19,
     manageStock: false,
   },
   {
@@ -14152,7 +14152,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/73c80d4ef7-2-6.webp",
     category: "Beleza e Cuidado Pessoal",
-    stock: -13,
+    stock: -14,
     manageStock: false,
   },
   {
@@ -14647,7 +14647,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/f4f83fa522-1.jpg",
     category: "Salão & Barbearia",
-    stock: -32,
+    stock: -33,
     manageStock: false,
   },
   {
