@@ -2,7 +2,7 @@
 // (c7drop.com.br) via API pública. Preço é o custo do fornecedor — quem
 // revende define sua própria margem em cima disso. Sem descrição: o texto
 // do anúncio é gerado por IA na hora, não fica salvo aqui.
-// Snapshot de 2026-12-19 — 1404 produtos, na ordem retornada pela API
+// Snapshot de 2026-12-19 — 1401 produtos, na ordem retornada pela API
 // (sort=relevance). As categorias "Fora de Estoque" e "Anúncios em Massa"
 // ficam no arquivo de propósito: quem filtra é o c7drop-product-picker.
 export type C7DropProduct = {
@@ -490,7 +490,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1794612815728-47928f58.webp",
     category: "Informática",
-    stock: 50,
+    stock: 0,
     manageStock: true,
   },
   {
@@ -600,7 +600,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1793232289852-788eaccb.webp",
     category: "Produtos diversos",
-    stock: 50,
+    stock: 0,
     manageStock: true,
   },
   {
@@ -2041,7 +2041,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1786421063534-9039c9b4.webp",
     category: "Informática",
-    stock: 50,
+    stock: 0,
     manageStock: true,
   },
   {
@@ -4923,8 +4923,8 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/d933a932d1-1-3.webp",
     category: "Produtos diversos",
-    stock: -1,
-    manageStock: false,
+    stock: 0,
+    manageStock: true,
   },
   {
     id: "cmrnvrtgb0726iudh8fqiyq6q",
@@ -5221,7 +5221,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     image: "https://arquivos.c7drop.com.br/produtos-imagens/7817c547be-2-29.jpg",
     category: "Materiais de Pesca",
     stock: 0,
-    manageStock: false,
+    manageStock: true,
   },
   {
     id: "cmrnvrot406vaiudh1aygqoi7",
@@ -5242,8 +5242,8 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/643c6e87c7-image_9bb81fb6.png",
     category: "Materiais de Pesca",
-    stock: -1,
-    manageStock: false,
+    stock: 0,
+    manageStock: true,
   },
   {
     id: "cmrnvrogq06uwiudhoz26olkw",
@@ -5254,7 +5254,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     image: "https://arquivos.c7drop.com.br/produtos-imagens/da049125a2-4-24.jpg",
     category: "Materiais de Pesca",
     stock: 0,
-    manageStock: false,
+    manageStock: true,
   },
   {
     id: "cmrnvrob206uliudhc7a2scbd",
@@ -7127,17 +7127,6 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     manageStock: true,
   },
   {
-    id: "cmrnvqtsl05ieiudhwgfnu2yp",
-    name: "Rastreador Gps Moto, Carro, Caminhão A Prova D'água",
-    slug: "rastreador-gps-moto-carro-caminhao-a-prova-dagua",
-    priceCents: 11500,
-    compareAtPriceCents: null,
-    image: "https://arquivos.c7drop.com.br/produtos-imagens/0a874f7c64-5-21.jpg",
-    category: "Fones de Ouvido",
-    stock: -2,
-    manageStock: false,
-  },
-  {
     id: "cmrnvqtme05i3iudh6niy7k2x",
     name: "Fone Sem Fio Hrebo Bluetooth Premium EB-300",
     slug: "fone-sem-fio-hrebo-bluetooth-premium-eb-300",
@@ -7750,7 +7739,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/d15411eac0-1-40.jpg",
     category: "Produtos diversos",
-    stock: -34,
+    stock: -35,
     manageStock: false,
   },
   {
@@ -7981,7 +7970,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/cc1f6920dc-2.webp",
     category: "Brinquedos",
-    stock: -9,
+    stock: -10,
     manageStock: false,
   },
   {
@@ -9532,7 +9521,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/c6844e307c-1-17.jpg",
     category: "Brinquedos",
-    stock: -32,
+    stock: -33,
     manageStock: false,
   },
   {
@@ -10182,7 +10171,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     image: "https://arquivos.c7drop.com.br/produtos-imagens/6fc15ed143-1-17.webp",
     category: "Informática",
     stock: 0,
-    manageStock: false,
+    manageStock: true,
   },
   {
     id: "cmrnvpgdy03g4iudh7udh04z7",
@@ -11197,17 +11186,6 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     manageStock: true,
   },
   {
-    id: "cmrnvozns02u7iudhl6y38pfe",
-    name: "Rímel / Mascara de cílios Preto Glam Vivai UNIDADE",
-    slug: "rimel-mascara-de-cilios-preto-glam-vivai-unidade",
-    priceCents: 1400,
-    compareAtPriceCents: null,
-    image: "https://arquivos.c7drop.com.br/produtos-imagens/82b7391401-Prancheta-3-53.png",
-    category: "Beleza e Cuidado Pessoal",
-    stock: 0,
-    manageStock: true,
-  },
-  {
     id: "cmrnvozhk02u2iudhkp0lgqo1",
     name: "Paleta de Contorno Matte - Vivai 1058.1.8 unidade",
     slug: "paleta-de-contorno-matte-vivai-1058-1-8-unidade",
@@ -11250,17 +11228,6 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     category: "Umidificadores & Ventiladores",
     stock: -1,
     manageStock: false,
-  },
-  {
-    id: "cmrnvoyh602t0iudhj5fqvu7q",
-    name: "Máscara Para Cílios A Prova D’Água 2X1 17g",
-    slug: "mascara-para-cilios-a-prova-dagua-2x1-17g",
-    priceCents: 1400,
-    compareAtPriceCents: null,
-    image: "https://arquivos.c7drop.com.br/produtos-imagens/ba62ca2ec9-Prancheta-4-41.png",
-    category: "Beleza e Cuidado Pessoal",
-    stock: 0,
-    manageStock: true,
   },
   {
     id: "cmrnvoyb002suiudhw19er608",
@@ -11797,9 +11764,9 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     priceCents: 65000,
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/b24e9f2d00-Prancheta-1-7.png",
-    category: "Informática",
-    stock: -8,
-    manageStock: false,
+    category: "Fora de Estoque Até 4 de Janeiro",
+    stock: 0,
+    manageStock: true,
   },
   {
     id: "cmrnvopa002j7iudh9q3zwvyy",
@@ -12006,9 +11973,9 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     priceCents: 29900,
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/f263c61ceb-Prancheta-2-19.png",
-    category: "Fones de Ouvido",
-    stock: -2,
-    manageStock: false,
+    category: "Fora de Estoque Até 4 de Janeiro",
+    stock: 0,
+    manageStock: true,
   },
   {
     id: "cmrnvom1h02fliudheibz6zfy",
@@ -13403,9 +13370,9 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     priceCents: 17300,
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/85c284017c-5-10.png",
-    category: "Fones de Ouvido",
+    category: "Fora de Estoque Até 4 de Janeiro",
     stock: 0,
-    manageStock: false,
+    manageStock: true,
   },
   {
     id: "cmrnvnztl01k8iudh14lw5hky",
@@ -14317,7 +14284,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/e06dc814ab-1-22.webp",
     category: "Brinquedos",
-    stock: 43,
+    stock: 42,
     manageStock: true,
   },
   {
