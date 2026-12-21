@@ -237,7 +237,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1795032443227-18efdca9.webp",
     category: "Iluminação",
-    stock: 39,
+    stock: 38,
     manageStock: true,
   },
   {
@@ -281,7 +281,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1794695288348-ae4f6ed0.webp",
     category: "Ring Light & Suportes",
-    stock: 37,
+    stock: 34,
     manageStock: true,
   },
   {
@@ -303,7 +303,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1794692557111-add863f4.webp",
     category: "Carregadores & Power Banks",
-    stock: 40,
+    stock: 39,
     manageStock: true,
   },
   {
@@ -347,7 +347,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1794674523899-5ba8c2a3.webp",
     category: "Informática",
-    stock: 49,
+    stock: 48,
     manageStock: true,
   },
   {
@@ -1095,7 +1095,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1791290442082-4bb76c43.webp",
     category: "Brinquedos",
-    stock: 78,
+    stock: 77,
     manageStock: true,
   },
   {
@@ -1238,7 +1238,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1796429934250-6de52ade.webp",
     category: "Fora de Estoque Até 4 de Janeiro",
-    stock: 0,
+    stock: 49,
     manageStock: true,
   },
   {
@@ -1370,7 +1370,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1788435279735-a9afa59f.webp",
     category: "Fones de Ouvido",
-    stock: 100,
+    stock: 99,
     manageStock: true,
   },
   {
@@ -2818,11 +2818,11 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     id: "cmrslwlqe000pnc2t5de7f718",
     name: "Repetidor Wifi Range Extender N300 Cor Branco",
     slug: "repetidor-wifi-range-extender-n300-cor-branco",
-    priceCents: 8500,
+    priceCents: 10500,
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/551caafefc-3-17.webp",
     category: "Informática",
-    stock: 0,
+    stock: 50,
     manageStock: true,
   },
   {
@@ -3009,7 +3009,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/8a73803c88-1-64.jpg",
     category: "Ferramentas",
-    stock: -1,
+    stock: -2,
     manageStock: false,
   },
   {
@@ -3471,7 +3471,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/fa86f54ffa-1-16.jpg",
     category: "Casa e Utensílios Domésticos",
-    stock: -42,
+    stock: -43,
     manageStock: false,
   },
   {
@@ -4306,9 +4306,9 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     priceCents: 9900,
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/35cc762467-1-21.jpg",
-    category: "Casa e Utensílios Domésticos",
-    stock: -9,
-    manageStock: false,
+    category: "Fora de Estoque",
+    stock: 0,
+    manageStock: true,
   },
   {
     id: "cmrnvs34707gsiudh6x4oh0ol",
@@ -5385,7 +5385,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/37dda9113c-3-11.jpg",
     category: "Casa e Utensílios Domésticos",
-    stock: -7,
+    stock: -8,
     manageStock: false,
   },
   {
@@ -6661,7 +6661,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/8df0656441-1-29.jpg",
     category: "Fora de Estoque Até 4 de Janeiro",
-    stock: 0,
+    stock: 50,
     manageStock: true,
   },
   {
@@ -7728,7 +7728,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/d15411eac0-1-40.jpg",
     category: "Produtos diversos",
-    stock: -36,
+    stock: -38,
     manageStock: false,
   },
   {
@@ -8058,7 +8058,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/36bd23f700-1-15.jpg",
     category: "Brinquedos",
-    stock: 38,
+    stock: 36,
     manageStock: true,
   },
   {
@@ -8377,7 +8377,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/25049e7833-9-16.jpg",
     category: "Câmeras",
-    stock: -8,
+    stock: -9,
     manageStock: false,
   },
   {
@@ -9059,7 +9059,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/2d4fc0576c-6-37.jpg",
     category: "Mais vendidos",
-    stock: -44,
+    stock: -45,
     manageStock: false,
   },
   {
@@ -9268,7 +9268,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/f4abcae5d2-5-29.jpg",
     category: "Casa e Utensílios Domésticos",
-    stock: -105,
+    stock: -106,
     manageStock: false,
   },
   {
@@ -9774,7 +9774,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/5560adc910-4-7.jpg",
     category: "Produtos diversos",
-    stock: -15,
+    stock: -16,
     manageStock: false,
   },
   {
@@ -10918,7 +10918,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/bf6f998b3c-Prancheta-4-9.png",
     category: "Produtos diversos",
-    stock: -4,
+    stock: -5,
     manageStock: false,
   },
   {
@@ -11138,7 +11138,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/b6e8e85481-Prancheta-1-58.png",
     category: "Salão & Barbearia",
-    stock: -30,
+    stock: -31,
     manageStock: false,
   },
   {
@@ -11896,8 +11896,8 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     priceCents: 9100,
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/dc051acdd9-Prancheta-1-28.png",
-    category: "Fora de Estoque",
-    stock: 96,
+    category: "Fora de Estoque Até 4 de Janeiro",
+    stock: 0,
     manageStock: true,
   },
   {
@@ -12073,7 +12073,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/e52555c033-Prancheta-1-6.png",
     category: "Games",
-    stock: 0,
+    stock: -1,
     manageStock: false,
   },
   {
@@ -12688,9 +12688,9 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     priceCents: 6400,
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/823bab1c0e-1-5.png",
-    category: "Casa e Utensílios Domésticos",
+    category: "Fora de Estoque",
     stock: -23,
-    manageStock: false,
+    manageStock: true,
   },
   {
     id: "cmrnvoap1020yiudhqo0q352n",
@@ -12766,7 +12766,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/c16ad7ee15-1.png",
     category: "Fora de Estoque",
-    stock: 79,
+    stock: 78,
     manageStock: true,
   },
   {
@@ -13085,7 +13085,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/2bf7863297-1-1.png",
     category: "Caixas de Som",
-    stock: -82,
+    stock: -83,
     manageStock: false,
   },
   {
@@ -13173,7 +13173,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/35da6fb564-1-6.png",
     category: "Mais vendidos",
-    stock: -1,
+    stock: -2,
     manageStock: false,
   },
   {
@@ -13294,7 +13294,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/a40677f55e-1-2.png",
     category: "Iluminação",
-    stock: -23,
+    stock: -24,
     manageStock: false,
   },
   {
@@ -13470,7 +13470,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/f15933ee87-Caranguejo-Fujao-Brinquedo-Sr-Joe-Toca-Musica-Sensor-Bebe.jpg",
     category: "Fora de Estoque Até 4 de Janeiro",
-    stock: 0,
+    stock: 50,
     manageStock: true,
   },
   {
@@ -13910,7 +13910,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/75f1416e32-AspiradorPorttilAutomotivoPotenteRecarregvel-833424-MLB52275247199_112022.jpeg",
     category: "Promoções do Mês",
-    stock: -82,
+    stock: -83,
     manageStock: false,
   },
   {
@@ -14064,7 +14064,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/3450091448-1-1.webp",
     category: "Caixas de Som",
-    stock: -320,
+    stock: -321,
     manageStock: false,
   },
   {
@@ -14262,7 +14262,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/45b8030acf-6-7.webp",
     category: "Brinquedos",
-    stock: 5,
+    stock: 50,
     manageStock: true,
   },
   {
@@ -14438,7 +14438,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/5c721c63a7-0-KitCUniLousaMgicaTabletInfantilPol.jpeg",
     category: "Brinquedos",
-    stock: -1,
+    stock: -2,
     manageStock: false,
   },
   {
@@ -14746,7 +14746,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/6e6105413f-12-33.webp",
     category: "Salão & Barbearia",
-    stock: -32,
+    stock: -33,
     manageStock: false,
   },
   {
@@ -15086,8 +15086,8 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     priceCents: 5000,
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/1935ea354f-11-31.webp",
-    category: "Fora de Estoque Até 4 de Janeiro",
-    stock: 0,
+    category: "Brinquedos",
+    stock: 100,
     manageStock: true,
   },
   {
@@ -15142,7 +15142,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/197008a9bb-3-FoneOuvidoGatinhaBluetoothLedOrelhaGatoCria.jpeg",
     category: "Fones de Ouvido",
-    stock: -31,
+    stock: -32,
     manageStock: false,
   },
   {
@@ -15263,7 +15263,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/d699bc7680-1-7.png",
     category: "Promoções do Mês",
-    stock: 22,
+    stock: 20,
     manageStock: true,
   },
   {
@@ -15417,7 +15417,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/1e94d067fa-71p7JN9q-pL._AC_SL1000_-1.jpg",
     category: "Caixas de Som",
-    stock: -56,
+    stock: -57,
     manageStock: false,
   },
 ];
