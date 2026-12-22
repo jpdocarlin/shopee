@@ -2,7 +2,7 @@
 // (c7drop.com.br) via API pública. Preço é o custo do fornecedor — quem
 // revende define sua própria margem em cima disso. Sem descrição: o texto
 // do anúncio é gerado por IA na hora, não fica salvo aqui.
-// Snapshot de 2026-12-22 — 1400 produtos, na ordem retornada pela API
+// Snapshot de 2026-12-22 — 1405 produtos, na ordem retornada pela API
 // (sort=relevance). As categorias "Fora de Estoque" e "Anúncios em Massa"
 // ficam no arquivo de propósito: quem filtra é o c7drop-product-picker.
 export type C7DropProduct = {
@@ -20,6 +20,61 @@ export type C7DropProduct = {
 };
 
 export const C7DROP_PRODUCTS: C7DropProduct[] = [
+  {
+    id: "cmxz7ncvx21x8wksw3zy1y1zc",
+    name: "Cabo Kd-100c Tipo-c 1m Turbo 6a Digital - Carga Rápida Preto ",
+    slug: "cabo-kd-100c-tipo-c-1m-turbo-6a-digital-carga-rapida-preto",
+    priceCents: 2600,
+    compareAtPriceCents: null,
+    image: "https://arquivos.c7drop.com.br/uploads/1797974371136-203fd3ba.webp",
+    category: "Produtos diversos",
+    stock: 50,
+    manageStock: true,
+  },
+  {
+    id: "cmxz71q4o21nwwksw6g8ungvk",
+    name: "Carregador Turbo Agold 40w Ca40-6 Tipo C Para iPhone",
+    slug: "carregador-turbo-agold-40w-ca40-6-tipo-c-para-iphone",
+    priceCents: 3000,
+    compareAtPriceCents: null,
+    image: "https://arquivos.c7drop.com.br/uploads/1797973205756-05f4279d.webp",
+    category: "Carregadores & Power Banks",
+    stock: 50,
+    manageStock: true,
+  },
+  {
+    id: "cmxz67i1m215pwksw0g8t3sew",
+    name: "HFT-03 Fita De Rgb Led 5 Metros Cor Da Luz Com 44 chaves Controlador",
+    slug: "hft-03-fita-de-rgb-led-5-metros-cor-da-luz-com-44-chaves-controlador",
+    priceCents: 3800,
+    compareAtPriceCents: null,
+    image: "https://arquivos.c7drop.com.br/uploads/1797971882711-ee42d2e2.webp",
+    category: "Iluminação",
+    stock: 50,
+    manageStock: true,
+  },
+  {
+    id: "cmxz5fdey20rgwkswndt8ruyw",
+    name: "Fone De Ouvido Bluetooth Gamer 5.3 Digital Fn-b23 Preto",
+    slug: "fone-de-ouvido-bluetooth-gamer-5-3-digital-fn-b23-preto",
+    priceCents: 4401,
+    compareAtPriceCents: null,
+    image: "https://arquivos.c7drop.com.br/uploads/1797970526962-bb94dc06.webp",
+    category: "Fones de Ouvido",
+    stock: 50,
+    manageStock: true,
+  },
+  {
+    id: "cmxz4fc5s207rwksw6v5q173i",
+    name: "Livro Educativo Infantil Interativo Com Som Bilingue Inteligência Letras Números Cores Animais Frutas Brinquedo Pedagógico Crianças 3+ Anos Portugues Ingles",
+    slug: "livro-educativo-infantil-interativo-com-som-bilingue-inteligencia-letras-numeros-cores-animais-frutas-brinquedo-pedagogico-criancas-3-anos-portugues-ingles",
+    priceCents: 4700,
+    compareAtPriceCents: null,
+    image: "https://arquivos.c7drop.com.br/uploads/1797968552563-800fa256.webp",
+    category: "Brinquedos",
+    stock: 50,
+    manageStock: true,
+  },
   {
     id: "cmxtlib1p40gzlrtehl3rf8ky",
     name: "Embaralhador De Cartas Automático Baralhos Truco Uno A Pilha",
@@ -391,7 +446,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1794612000974-ac457659.webp",
     category: "Papelaria",
-    stock: 48,
+    stock: 47,
     manageStock: true,
   },
   {
@@ -787,7 +842,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1792530596443-b3d30273.webp",
     category: "Fones de Ouvido",
-    stock: 45,
+    stock: 44,
     manageStock: true,
   },
   {
@@ -1194,7 +1249,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1789941225766-35ee5c40.webp",
     category: "Brinquedos",
-    stock: 47,
+    stock: 46,
     manageStock: true,
   },
   {
@@ -1436,7 +1491,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1788268540502-23a3d6cd.webp",
     category: "Fones de Ouvido",
-    stock: 29,
+    stock: 28,
     manageStock: true,
   },
   {
@@ -2492,7 +2547,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1784987211580-832ecde6.webp",
     category: "Beleza e Cuidado Pessoal",
-    stock: 47,
+    stock: 46,
     manageStock: true,
   },
   {
@@ -3504,7 +3559,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/ada1beac56-1-13.jpg",
     category: "Casa e Utensílios Domésticos",
-    stock: -6,
+    stock: -7,
     manageStock: false,
   },
   {
@@ -4307,7 +4362,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/35cc762467-1-21.jpg",
     category: "Fora de Estoque",
-    stock: 1,
+    stock: 0,
     manageStock: true,
   },
   {
@@ -4461,7 +4516,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/cba98834dc-2-1.webp",
     category: "Casa e Utensílios Domésticos",
-    stock: -21,
+    stock: -22,
     manageStock: false,
   },
   {
@@ -4516,7 +4571,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/d67f1fbcb4-1-3.jpg",
     category: "Iluminação",
-    stock: -2,
+    stock: -3,
     manageStock: false,
   },
   {
@@ -7541,7 +7596,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/9290ffd845-6-3.jpg",
     category: "Fora de Estoque",
-    stock: 50,
+    stock: 0,
     manageStock: true,
   },
   {
@@ -7958,9 +8013,9 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     priceCents: 10000,
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/cc1f6920dc-2.webp",
-    category: "Brinquedos",
+    category: "Fora de Estoque",
     stock: -14,
-    manageStock: false,
+    manageStock: true,
   },
   {
     id: "cmrnvqfx604w7iudhgkyq5ss1",
@@ -12766,7 +12821,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/c16ad7ee15-1.png",
     category: "Fora de Estoque",
-    stock: 78,
+    stock: 77,
     manageStock: true,
   },
   {
@@ -13700,9 +13755,9 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     priceCents: 2700,
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/b4c9242e39-7.jpg",
-    category: "Promoções do Mês",
+    category: "Fora de Estoque",
     stock: -6,
-    manageStock: false,
+    manageStock: true,
   },
   {
     id: "cmrnvnuck0198iudhz2y3zz86",
@@ -13910,7 +13965,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/75f1416e32-AspiradorPorttilAutomotivoPotenteRecarregvel-833424-MLB52275247199_112022.jpeg",
     category: "Promoções do Mês",
-    stock: -83,
+    stock: -85,
     manageStock: false,
   },
   {
@@ -14251,7 +14306,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/60bfbcb305-1.png",
     category: "Salão & Barbearia",
-    stock: -101,
+    stock: -102,
     manageStock: false,
   },
   {
@@ -14823,7 +14878,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/ca6b47d438-1-47.jpg",
     category: "Brinquedos",
-    stock: -7,
+    stock: -8,
     manageStock: false,
   },
   {
