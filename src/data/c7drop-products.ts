@@ -555,8 +555,8 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     priceCents: 8500,
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1794255538536-43dcb613.webp",
-    category: "Casa e Utensílios Domésticos",
-    stock: 48,
+    category: "Fora de Estoque Até 4 de Janeiro",
+    stock: 0,
     manageStock: true,
   },
   {
@@ -2316,7 +2316,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1785960315315-ff5f6373.webp",
     category: "Casa e Utensílios Domésticos",
-    stock: 36,
+    stock: 35,
     manageStock: true,
   },
   {
@@ -9378,7 +9378,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/a442109318-1-34.jpg",
     category: "Fora de Estoque",
-    stock: 1,
+    stock: 0,
     manageStock: true,
   },
   {
