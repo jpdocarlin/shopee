@@ -1150,7 +1150,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1791290442082-4bb76c43.webp",
     category: "Brinquedos",
-    stock: 77,
+    stock: 76,
     manageStock: true,
   },
   {
@@ -1425,7 +1425,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1788435279735-a9afa59f.webp",
     category: "Fones de Ouvido",
-    stock: 97,
+    stock: 96,
     manageStock: true,
   },
   {
@@ -8113,7 +8113,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/36bd23f700-1-15.jpg",
     category: "Brinquedos",
-    stock: 36,
+    stock: 35,
     manageStock: true,
   },
   {
@@ -10885,7 +10885,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/cf9383dc84-capa.jpg",
     category: "Umidificadores & Ventiladores",
-    stock: -24,
+    stock: -27,
     manageStock: false,
   },
   {
