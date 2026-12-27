@@ -1744,7 +1744,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1787857879084-2b4c2d59.webp",
     category: "Casa e Utensílios Domésticos",
-    stock: 31,
+    stock: 30,
     manageStock: true,
   },
   {
@@ -3086,7 +3086,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/ec39be50d8-6-54.jpg",
     category: "Casa e Utensílios Domésticos",
-    stock: 0,
+    stock: -1,
     manageStock: false,
   },
   {
@@ -4824,7 +4824,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/0b0cf2301f-6-49.jpg",
     category: "Games",
-    stock: -3,
+    stock: -4,
     manageStock: false,
   },
   {
@@ -9323,7 +9323,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/f4abcae5d2-5-29.jpg",
     category: "Casa e Utensílios Domésticos",
-    stock: -110,
+    stock: -111,
     manageStock: false,
   },
   {
@@ -12315,7 +12315,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/85dcbcfb22-Prancheta-3-14.png",
     category: "Carregadores & Power Banks",
-    stock: -7,
+    stock: -8,
     manageStock: false,
   },
   {
@@ -12399,7 +12399,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     id: "cmrnvog8o028ziudhmdh96hq9",
     name: "Lampada Bluetooth Luz Rgb Música Caixinha Som C/ Controle",
     slug: "lampada-bluetooth-luz-rgb-musica-caixinha-som-c-controle",
-    priceCents: 1900,
+    priceCents: 2500,
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/24e2f7aed5-Prancheta-2-2.png",
     category: "Iluminação",
@@ -13822,7 +13822,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/26d5944254-4-3.webp",
     category: "Media Streaming",
-    stock: -6,
+    stock: -7,
     manageStock: false,
   },
   {
@@ -13921,7 +13921,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/9a5d081df4-2-2.webp",
     category: "Brinquedos",
-    stock: -581,
+    stock: -582,
     manageStock: false,
   },
   {
