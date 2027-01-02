@@ -985,7 +985,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/uploads/1791848946226-3c404c7f.webp",
     category: "Ring Light & Suportes",
-    stock: 49,
+    stock: 47,
     manageStock: true,
   },
   {
@@ -3394,7 +3394,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/6ad317b806-capa.jpg",
     category: "Ferramentas",
-    stock: -5,
+    stock: -6,
     manageStock: false,
   },
   {
@@ -8333,7 +8333,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/ceb2aed235-2.jpg",
     category: "Informática",
-    stock: 38,
+    stock: 37,
     manageStock: true,
   },
   {
@@ -13965,7 +13965,7 @@ export const C7DROP_PRODUCTS: C7DropProduct[] = [
     compareAtPriceCents: null,
     image: "https://arquivos.c7drop.com.br/produtos-imagens/75f1416e32-AspiradorPorttilAutomotivoPotenteRecarregvel-833424-MLB52275247199_112022.jpeg",
     category: "Promoções do Mês",
-    stock: -106,
+    stock: -108,
     manageStock: false,
   },
   {
